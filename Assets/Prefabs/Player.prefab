@@ -4859,7 +4859,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 2263f04e68fd4264c918ad18fd67bd9f, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.2
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -10395,7 +10395,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: e16b6d55d9afe4b4ba6bd1a949c21068, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0.3
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -10538,7 +10538,7 @@ MonoBehaviour:
   MinGrindingSpeed: 8
   MaxGrindingSpeed: 20
   MinGrindingVolume: 0.01
-  MaxGrindingVolume: 0.2
+  MaxGrindingVolume: 0.08
   Bullet: {fileID: 5858670485435575731, guid: a75571ea4f6338e428ac700339ea94d6, type: 3}
   Shell: {fileID: 227764801031375506, guid: 03e780a42fa12c5439ed75f8d0ce5578, type: 3}
   FirePoint: {fileID: 8436591095055123656}

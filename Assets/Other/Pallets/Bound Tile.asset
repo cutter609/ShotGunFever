@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Bound Tile
   m_EditorClassIdentifier: 
   m_DefaultSprite: {fileID: -1122783497, guid: f22bb2f03ab697142a43beb5cebf5035, type: 3}
-  m_DefaultGameObject: {fileID: 0}
+  m_DefaultGameObject: {fileID: 336279032880366174, guid: 37c45924654f93b4799087e58b541f99, type: 3}
   m_DefaultColliderType: 1
   m_TilingRules:
   - m_Id: 0

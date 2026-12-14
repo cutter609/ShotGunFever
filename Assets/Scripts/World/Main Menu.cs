@@ -65,7 +65,14 @@ public class MainMenu : MonoBehaviour
     }
     public void LoadLevel(int SceneIndex)
     {
-        SceneManager.LoadScene(SceneIndex);
+        if (SceneIndex >= 0)
+        {
+            SceneManager.LoadScene(SceneIndex);
+        }
+        else
+        {
+            SceneManager.LoadScene(SceneIndex + SceneManager.sceneCountInBuildSettings);
+        }
     }
     public void Quit()
     {
