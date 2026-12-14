@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -25,6 +26,8 @@ public class Bullet : MonoBehaviour
     private Vector2 Velocity;
 
     private LevelController levelController;
+
+    public float SpawnMoveMult = 0.1f;
 
 
 
@@ -77,6 +80,17 @@ public class Bullet : MonoBehaviour
                 main.startColor = levelController.TileMapColor;
                 PlayAudioRandomPitch(ParticleGround.GetComponent<AudioSource>(), PitchRange);
                 break;
+            case "Bouncy":
+                Vector2 a = collision.GetContact(0).normal; //normal vector of surface of collider
+                Vector2 b = new Vector2(Mathf.Cos(gameObject.transform.rotation.eulerAngles.z * Mathf.Deg2Rad),
+                                        Mathf.Sin(gameObject.transform.rotation.eulerAngles.z * Mathf.Deg2Rad)) * -1; //vector of where the bullet is coming from
+                float angle = (Mathf.Atan2(a.y, a.x) - Mathf.Atan2(b.y, b.x)) * Mathf.Rad2Deg;
+
+                Instantiate(gameObject, gameObject.transform.position + new Vector3(a.x, a.y, 0) * SpawnMoveMult, 
+                            Quaternion.Euler(0, 0, gameObject.transform.rotation.eulerAngles.z + 2 * angle + 180));
+                
+                break;
+                
         }
         Rigidbody2D Hitrb = Hit.GetComponent<Rigidbody2D>();
         if (Hitrb != null)

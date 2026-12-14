@@ -20,6 +20,7 @@ TagManager:
   - Agent Limb
   - UI
   - Ghost
+  - Bouncy
   layers:
   - Default
   - TransparentFX
